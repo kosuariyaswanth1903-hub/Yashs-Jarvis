@@ -8,6 +8,8 @@ Follow these instructions to download, install, and run your own YASH-JARVIS ass
 
 - Windows 10 or Windows 11
 - Python 3.13
+- Python 3.12
+- Python 3.11
 - Internet connection for downloading dependencies
 - Microphone and speakers
 - Sufficient storage for the project and dependencies
